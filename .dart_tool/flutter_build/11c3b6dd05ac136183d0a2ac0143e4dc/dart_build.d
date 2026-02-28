@@ -1,0 +1,1 @@
+ D:\\Projects\\Multi-Vendors-app\\.dart_tool\\flutter_build\\11c3b6dd05ac136183d0a2ac0143e4dc\\dart_build_result.json:  D:\\Flutter_setup\\flutter\\bin\\cache\\dart-sdk\\version D:\\Projects\\Multi-Vendors-app\\.dart_tool\\package_config.json D:\\Projects\\Multi-Vendors-app\\pubspec.yaml d:\\projects\\multi-vendors-app\\.dart_tool\\package_config.json

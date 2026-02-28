@@ -1,0 +1,1 @@
+ D:\\Projects\\Multi-Vendors-app\\.dart_tool\\flutter_build\\11c3b6dd05ac136183d0a2ac0143e4dc\\native_assets.json: 

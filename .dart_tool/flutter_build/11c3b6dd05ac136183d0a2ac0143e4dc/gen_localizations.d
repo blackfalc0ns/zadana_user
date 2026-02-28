@@ -1,0 +1,1 @@
+ D:\\Projects\\Multi-Vendors-app\\lib\\l10n\\app_localizations_ar.dart D:\\Projects\\Multi-Vendors-app\\lib\\l10n\\app_localizations_en.dart D:\\Projects\\Multi-Vendors-app\\lib\\l10n\\app_localizations.dart:  D:\\Projects\\Multi-Vendors-app\\l10n.yaml D:\\Projects\\Multi-Vendors-app\\lib\\l10n\\intl_ar.arb D:\\Projects\\Multi-Vendors-app\\lib\\l10n\\intl_en.arb
